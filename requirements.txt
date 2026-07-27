@@ -1,0 +1,2 @@
+# ssh_enum — pure standard library. No third-party dependencies required.
+# Listed for clarity / future optional extensions only.
